@@ -103,3 +103,7 @@ The repository includes automated pytest tests (`tests/test_llm_api.py`, `tests/
 ## Security and deployment decision
 
 **Local-only POC.** Bind Uvicorn to `127.0.0.1`. Do not publish port 8002 or put the API behind a public reverse proxy without authentication, request limits, sanitized errors, and dependency review. No performance, uptime, or production-security guarantee is asserted.
+
+## Community and contributions
+
+Try the local API with a non-sensitive prompt and share reproducible integration issues or recovery scenarios. Open a GitHub issue with relevant versions, expected behavior and reproducible steps, where applicable. If this repository is useful to your work, consider starring it.
